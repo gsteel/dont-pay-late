@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "075b135aeca9d622e3e98cdd35fbf373",
+    "content-hash": "76435a81aa4769722bf1abcc483cfbcc",
     "packages": [
         {
             "name": "azjezz/psl",
@@ -6214,16 +6214,16 @@
         },
         {
             "name": "filp/whoops",
-            "version": "2.19.3",
+            "version": "2.19.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filp/whoops.git",
-                "reference": "d5480d53f10069dc4620a39f87e38e8945d47322"
+                "reference": "288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filp/whoops/zipball/d5480d53f10069dc4620a39f87e38e8945d47322",
-                "reference": "d5480d53f10069dc4620a39f87e38e8945d47322",
+                "url": "https://api.github.com/repos/filp/whoops/zipball/288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb",
+                "reference": "288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb",
                 "shasum": ""
             },
             "require": {
@@ -6273,7 +6273,7 @@
             ],
             "support": {
                 "issues": "https://github.com/filp/whoops/issues",
-                "source": "https://github.com/filp/whoops/tree/2.19.3"
+                "source": "https://github.com/filp/whoops/tree/2.19.4"
             },
             "funding": [
                 {
@@ -6281,8 +6281,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-09T23:30:17+00:00",
-            "published-time": "2026-11-09T23:32:45+00:00"
+            "time": "2026-12-04T01:02:35+00:00",
+            "published-time": "2026-12-04T01:15:19+00:00"
         },
         {
             "name": "kelunik/certificate",
@@ -6345,20 +6345,20 @@
         },
         {
             "name": "laminas/laminas-development-mode",
-            "version": "3.15.0",
+            "version": "3.16.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laminas/laminas-development-mode.git",
-                "reference": "87611d4d742dc314244dcbe4e173a2af11a7c0bc"
+                "reference": "296f14569969ee2f6191ca7d9ba3f1879c699000"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laminas/laminas-development-mode/zipball/87611d4d742dc314244dcbe4e173a2af11a7c0bc",
-                "reference": "87611d4d742dc314244dcbe4e173a2af11a7c0bc",
+                "url": "https://api.github.com/repos/laminas/laminas-development-mode/zipball/296f14569969ee2f6191ca7d9ba3f1879c699000",
+                "reference": "296f14569969ee2f6191ca7d9ba3f1879c699000",
                 "shasum": ""
             },
             "require": {
-                "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0"
+                "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "conflict": {
                 "zfcampus/zf-development-mode": "*"
@@ -6367,7 +6367,7 @@
                 "laminas/laminas-coding-standard": "~3.1.0",
                 "mikey179/vfsstream": "^1.6.12",
                 "phpunit/phpunit": "^11.5.42",
-                "psalm/plugin-phpunit": "^0.19.5",
+                "psalm/plugin-phpunit": "^0.22.0",
                 "vimeo/psalm": "^6.13.1"
             },
             "bin": [
@@ -6398,12 +6398,12 @@
             },
             "funding": [
                 {
-                    "url": "https://funding.communitybridge.org/projects/laminas-project",
-                    "type": "community_bridge"
+                    "url": "https://crowdfunding.linuxfoundation.org/initiatives/laminas-project",
+                    "type": "custom"
                 }
             ],
-            "time": "2025-10-14T21:17:32+00:00",
-            "published-time": "2025-10-14T21:18:41+00:00"
+            "time": "2026-12-04T10:36:42+00:00",
+            "published-time": "2026-12-04T10:37:23+00:00"
         },
         {
             "name": "league/uri",
@@ -7595,16 +7595,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "12.5.45",
+            "version": "12.5.47",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "ca97be2931de6a0adf824da12889cbf935a016e9"
+                "reference": "d3418c200210c3c9a5e8a5b68b7e6e601d1f21d3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/ca97be2931de6a0adf824da12889cbf935a016e9",
-                "reference": "ca97be2931de6a0adf824da12889cbf935a016e9",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/d3418c200210c3c9a5e8a5b68b7e6e601d1f21d3",
+                "reference": "d3418c200210c3c9a5e8a5b68b7e6e601d1f21d3",
                 "shasum": ""
             },
             "require": {
@@ -7673,7 +7673,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.45"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.47"
             },
             "funding": [
                 {
@@ -7681,8 +7681,8 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-11-19T12:16:09+00:00",
-            "published-time": "2026-11-19T12:17:59+00:00"
+            "time": "2026-12-04T09:21:11+00:00",
+            "published-time": "2026-12-04T09:24:02+00:00"
         },
         {
             "name": "psalm/plugin-phpunit",
