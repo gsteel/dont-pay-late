@@ -84,7 +84,7 @@
     },
     "require-dev": {
         "doctrine/coding-standard": "^14.0.0",
-        "filp/whoops": "^2.19.4",
+        "filp/whoops": "^2.19.5",
         "laminas/laminas-development-mode": "^3.16.0",
         "netglue/revs": "^1.6.1",
         "php-http/mock-client": "^1.6.1",
