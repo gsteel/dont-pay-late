@@ -12,7 +12,7 @@ workflows:
         - 'docker/setup-buildx-action@master'
     '.github/workflows/continuous-integration.yml':
         - 'actions/checkout@v7.0.1'
-        - 'codecov/codecov-action@v7.1.1'
+        - 'codecov/codecov-action@v7.2.0'
         - 'ramsey/composer-install@4.0.0'
         - 'shivammathur/setup-php@2.41.0'
 dependencies:
@@ -36,9 +36,9 @@ dependencies:
         commit: 'sha1-ed597411d8f924073f98dfc5c65a23a2325f34cd'
         owner_id: 44036562
         repo_id: 205262760
-    'codecov/codecov-action@v7.1.1':
-        ref: 'v7.1.1'
-        commit: 'sha1-303a32d7a59b442fa8d48b6a1cc6825c09c847a5'
+    'codecov/codecov-action@v7.2.0':
+        ref: 'v7.2.0'
+        commit: 'sha1-84b928902c8a96b3233d9019a0c1384c2a593d32'
         owner_id: 8226205
         repo_id: 200299178
         uses:
