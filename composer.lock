@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a7154384155044b79fdfd75841399427",
+    "content-hash": "819717e8049bb971d77bcb5940db09fd",
     "packages": [
         {
             "name": "azjezz/psl",
@@ -10496,16 +10496,16 @@
         },
         {
             "name": "vimeo/psalm",
-            "version": "6.22.0",
+            "version": "6.22.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vimeo/psalm.git",
-                "reference": "9466be608a27921d637c5c743d73574926c65bee"
+                "reference": "aef74d66a37ca5c5c1076bd0255d9953e4c207c4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vimeo/psalm/zipball/9466be608a27921d637c5c743d73574926c65bee",
-                "reference": "9466be608a27921d637c5c743d73574926c65bee",
+                "url": "https://api.github.com/repos/vimeo/psalm/zipball/aef74d66a37ca5c5c1076bd0255d9953e4c207c4",
+                "reference": "aef74d66a37ca5c5c1076bd0255d9953e4c207c4",
                 "shasum": ""
             },
             "require": {
@@ -10550,7 +10550,7 @@
                 "php-parallel-lint/php-parallel-lint": "^1.2",
                 "phpstan/phpdoc-parser": "^1.6",
                 "phpunit/phpunit": "^9.6",
-                "psalm/plugin-mockery": "^1.1",
+                "psalm/plugin-mockery": "^1.1 <1.4",
                 "psalm/plugin-phpunit": "^0.19",
                 "slevomat/coding-standard": "^8.4",
                 "squizlabs/php_codesniffer": "^3.6",
@@ -10610,8 +10610,8 @@
                 "issues": "https://github.com/vimeo/psalm/issues",
                 "source": "https://github.com/vimeo/psalm"
             },
-            "time": "2026-12-23T17:32:28+00:00",
-            "published-time": "2026-12-23T18:30:10+00:00"
+            "time": "2026-12-26T11:55:14+00:00",
+            "published-time": "2026-12-26T12:30:08+00:00"
         }
     ],
     "aliases": [],
